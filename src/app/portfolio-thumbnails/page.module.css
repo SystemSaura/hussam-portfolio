@@ -14,7 +14,7 @@
 
 .backLink {
   display: inline-block;
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 18px;
   color: #2762F8;
   text-decoration: none;
@@ -27,7 +27,7 @@
 }
 
 .pageTitle {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 56px;
   font-weight: normal;
   color: #001C46;
@@ -36,7 +36,7 @@
 }
 
 .pageSubtitle {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 20px;
   color: #6B7280;
   line-height: 1.6;
@@ -179,7 +179,7 @@
   display: flex;
   align-items: center;
   gap: 5px;
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   flex-wrap: nowrap;
   min-width: 0;
 }
@@ -246,7 +246,7 @@
 }
 
 .hashSymbol {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 22px;
   font-weight: 600;
   margin-right: 3px;
@@ -254,7 +254,7 @@
 }
 
 .numberText {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 22px;
   font-weight: 600;
 }
@@ -271,7 +271,7 @@
 
 /* Project Title */
 .projectTitle {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 22px;
   font-weight: 600;
   line-height: 1.2;
@@ -295,7 +295,7 @@
   display: flex;
   align-items: center;
   gap: 7px;
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 9px;
   opacity: 0.9;
 }
@@ -318,7 +318,7 @@
   backdrop-filter: blur(8px);
   padding: 4px 8px;
   border-radius: 7px;
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 6px;
   font-weight: 500;
   text-transform: uppercase;
@@ -359,7 +359,7 @@
 }
 
 .instructionsTitle {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 28px;
   font-weight: 600;
   color: #001C46;
@@ -367,7 +367,7 @@
 }
 
 .instructionsList {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 18px;
   color: #374151;
   line-height: 1.8;

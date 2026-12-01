@@ -34,7 +34,7 @@
 
 .homeHeaderSubheading {
   color: #001C46;
-  font: 48px "Flecha S", sans-serif;
+  font: 48px "Newsreader", sans-serif;
   font-weight: normal;
   line-height: 1.2;
   margin-bottom: 16px;
@@ -43,7 +43,7 @@
 
 .homeHeaderSubheadingRight {
   color: #001C46;
-  font: 34.1024px "Flecha S", sans-serif;
+  font: 34.1024px "Newsreader", sans-serif;
   font-weight: normal;
   line-height: 1.2;
   margin-bottom: 8px;
@@ -165,7 +165,7 @@
 
 /* Main title - both lines left-aligned */
 .flechaHeroTitle {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 90px;
   font-weight: normal;
   color: #001C46;

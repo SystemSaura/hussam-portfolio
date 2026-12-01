@@ -84,9 +84,9 @@
 
 /* Font Face Declarations */
 @font-face {
-  font-family: 'Flecha S';
-  src: url('/FlechaTestS-Regular-BF669881b0e7f3c.otf') format('opentype');
-  font-weight: normal;
+  font-family: 'Newsreader';
+  src: url('/Newsreader.woff2') format('woff2');
+  font-weight: 200 800;
   font-style: normal;
   font-display: swap;
 }
@@ -95,14 +95,6 @@
   font-family: 'Work Sans';
   src: url('/WorkSans-VariableFont_wght.ttf') format('truetype');
   font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Flecha S';
-  src: url('/FlechaTestS-Bold-BF669881b0e0c95.otf') format('opentype');
-  font-weight: bold;
   font-style: normal;
   font-display: swap;
 }
@@ -295,7 +287,7 @@
 
 /* Typography */
 .flecha-section-heading {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 34.1024px;
   font-weight: normal;
   color: #001C46;
@@ -310,7 +302,7 @@
 }
 
 .services-title {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 20px;
   font-weight: bold;
   color: #001C46;

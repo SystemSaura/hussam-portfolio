@@ -191,7 +191,7 @@ export default function PortfolioThumbnails() {
             borderRadius: '10px',
             fontSize: '17px',
             cursor: 'pointer',
-            fontFamily: 'Flecha S, sans-serif',
+            fontFamily: 'Newsreader, sans-serif',
             fontWeight: 600,
             transition: 'all 0.2s ease',
             boxShadow: '0 4px 12px rgba(39, 98, 248, 0.25)'
@@ -218,7 +218,7 @@ export default function PortfolioThumbnails() {
           borderRadius: '12px',
           color: '#1E40AF',
           fontSize: '15px',
-          fontFamily: 'Flecha S, sans-serif',
+          fontFamily: 'Newsreader, sans-serif',
           lineHeight: '1.6'
         }}>
           <strong>Fixed Dimensions:</strong> Each card renders at exactly 400×320px, then scales up for display

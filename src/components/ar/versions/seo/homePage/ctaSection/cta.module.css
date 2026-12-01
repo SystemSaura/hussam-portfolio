@@ -1,6 +1,6 @@
 /* CTA Section Styles */
 .flechaSectionHeading {
-  font-family: 'Flecha S', sans-serif;
+  font-family: 'Newsreader', sans-serif;
   font-size: 34.1024px;
   font-weight: normal;
   color: #001C46;
@@ -13,7 +13,7 @@
 
 .homeHeaderSubheading {
   color: #001C46;
-  font: 34.1024px "Flecha S", sans-serif;
+  font: 34.1024px "Newsreader", sans-serif;
   font-weight: normal;
   line-height: 1.2;
   margin-bottom: 16px;
